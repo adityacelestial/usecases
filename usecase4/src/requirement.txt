@@ -1,0 +1,11 @@
+langgraph
+langchain
+langchain-groq
+langchain-community
+langchain-tavily
+langchain-core
+groq
+python-dotenv
+numexpr
+wikipedia
+pydantic
